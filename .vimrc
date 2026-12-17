@@ -350,3 +350,6 @@ endif
 
 " linediff
 vnoremap <silent> L :Linediff<CR>
+
+" auto-git-diff
+let g:auto_git_diff_command_options="--stat -p --submodule -C -C --no-ext-diff"
